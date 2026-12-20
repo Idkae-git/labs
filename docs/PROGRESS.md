@@ -28,4 +28,4 @@ Au démarrage, le dossier LABS était vide et ne contenait aucun dépôt Git. Le
 
 Pour reprendre, commencer par README.md et ACCEPTANCE_CRITERIA.md. Le serveur, les données et le parcours de vérification de chaque moteur sont documentés dans les fiches spécialisées.
 
-Le Blueprint render.yaml décrit un service Docker LABS indépendant, avec un disque persistant de 1 Go pour SQLite. Sa création demande un dépôt accessible à Render et l’accord du propriétaire pour le coût. La mise en ligne reste en attente.
+Le Blueprint Render configure un Web Service Docker Free avec SQLite temporaire. La publication sur Render reste à effectuer depuis le tableau de bord.

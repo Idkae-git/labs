@@ -2,10 +2,5 @@ services:
   - type: web
     name: labs-station
     runtime: docker
-    plan: starter
-    numInstances: 1
+    plan: free
     healthCheckPath: /
-    disk:
-      name: labs-data
-      mountPath: /app/data
-      sizeGB: 1

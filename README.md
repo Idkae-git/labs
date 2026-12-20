@@ -30,7 +30,9 @@ node packages/radio-engine/live-check.mjs
 
 Les tests Playwright utilisent le Chrome Windows installé, le navigateur indiqué par CHROME_PATH ou Chromium installé avec npx playwright install chromium. Le test voix ouvre deux navigateurs avec des microphones synthétiques.
 
-La distribution se lance avec `node dist/apps/server/index.js`. Son serveur ne requiert aucune dépendance npm en production. Placer LABS_DB sur un disque persistant. Un hébergement distant doit fournir HTTPS et conserver une seule instance du serveur pour les salons en mémoire. Pour un hébergeur tel que Render, construire le Dockerfile, monter le disque sur /app/data et configurer ICE_SERVERS_JSON pour les appels à travers des réseaux différents. Le serveur accepte PORT fourni par l’hébergeur. La recette de déploiement distant reste à valider sur une instance réelle.
+La distribution locale démarre avec `node dist/apps/server/index.js`.
+
+Sur Render, choisir New → Web Service, le dépôt Idkae-git/labs, la branche main, Docker et le type Free. Laisser le répertoire racine vide. Le Dockerfile démarre le serveur sur le port fourni par Render. Le service utilise le stockage temporaire pour SQLite. Les comptes et projets synchronisés sont perdus à la mise en veille, au redémarrage ou au redéploiement. Les projets invités restent dans le navigateur utilisé. Le Blueprint du dépôt sélectionne aussi le plan gratuit.
 
 ## Documentation
 
